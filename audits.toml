@@ -6979,6 +6979,17 @@ criteria = "safe-to-deploy"
 delta = "0.6.3 -> 0.6.5"
 aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
 
+[[audits.objc2-av-foundation]]
+who = "Paul Adenot <padenot@mozilla.com>"
+criteria = "safe-to-deploy"
+version = "0.3.2"
+notes = """
+Generated Apple AVFoundation bindings from the objc2 project. The existing
+objc2 audit covers the generator. Reviewed the crate configuration, handwritten
+code, and the microphone authorization bindings used by Firefox.
+"""
+aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
+
 [[audits.objc2-core-foundation]]
 who = "Andy Leiserson <aleiserson@mozilla.com>"
 criteria = "safe-to-deploy"
@@ -12001,6 +12012,38 @@ user-id = 980
 start = "2023-07-29"
 end = "2026-06-02"
 aggregated-from = "https://raw.githubusercontent.com/mozilla/cargo-vet/main/supply-chain/audits.toml"
+
+[[trusted.cubeb]]
+criteria = "safe-to-deploy"
+user-id = 1258
+start = "2026-12-08"
+end = "2027-12-07"
+notes = "Mozilla-developed package."
+aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
+
+[[trusted.cubeb-backend]]
+criteria = "safe-to-deploy"
+user-id = 1258
+start = "2026-12-08"
+end = "2027-12-07"
+notes = "Mozilla-developed package."
+aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
+
+[[trusted.cubeb-core]]
+criteria = "safe-to-deploy"
+user-id = 1258
+start = "2026-12-08"
+end = "2027-12-07"
+notes = "Mozilla-developed package."
+aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
+
+[[trusted.cubeb-sys]]
+criteria = "safe-to-deploy"
+user-id = 1258
+start = "2026-12-08"
+end = "2027-12-07"
+notes = "Mozilla-developed package."
+aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
 
 [[trusted.derive_arbitrary]]
 criteria = "safe-to-deploy"
