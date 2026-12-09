@@ -11901,6 +11901,13 @@ start = "2021-01-11"
 end = "2027-02-06"
 aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
 
+[[trusted.canonical_json]]
+criteria = "safe-to-deploy"
+user-id = 97694
+start = "2020-08-17"
+end = "2027-12-08"
+aggregated-from = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml"
+
 [[trusted.cargo-platform]]
 criteria = "safe-to-deploy"
 user-id = 55123
